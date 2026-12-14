@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="A thoughtful AI learning companion that teaches Binary Search through guided practice, interactive visualisations, and progressive hints.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>FORMA — AI Learning Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="page-frame">
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Forma home"><span class="brand-mark"><i></i><i></i><i></i></span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#method">Method</a>
+          <a href="#concept">Concept</a>
+          <a href="#practice">Practice</a>
+          <a href="#insights">Insights</a>
+        </nav>
+        <div class="top-actions">
+          <span class="status-pill"><span class="status-dot"></span><span id="connection-label">Preview mode</span></span>
+          <a class="nav-cta" href="#practice">START LEARNING <span>↗</span></a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-pad">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> LEARN WITH INTENTION / 001</div>
+            <h1>Understand<br>the <span class="serif-word">why.</span><br>Not just the answer.</h1>
+            <p class="hero-sub">A learning companion that helps you think through a problem, spot the gap, and discover the logic for yourself.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#practice">Explore the lesson <span>↗</span></a>
+              <a class="text-link" href="#method">How it works <span>↓</span></a>
+            </div>
+            <div class="hero-footnote"><span class="mini-orbit">✳</span> ONE CONCEPT. THREE TURNS. REAL UNDERSTANDING.</div>
+          </div>
+          <div class="hero-visual" aria-label="Animated three-dimensional visualisation of a binary search array">
+            <div class="visual-topline"><span>LEARNING OBJECT / 01</span><span class="live-indicator"><i></i> INTERACTIVE MODEL</span></div>
+            <div class="visual-stage" id="hero-stage">
+              <div class="stage-glow"></div>
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+              <div class="axis axis-x"></div><div class="axis axis-y"></div>
+              <div class="hero-array" id="hero-array">
+                <div class="float-block block-a"><b>23</b><small>INDEX 04</small></div>
+                <div class="float-block block-b"><b>31</b><small>TARGET</small></div>
+                <div class="float-block block-c"><b>38</b><small>INDEX 06</small></div>
+                <div class="float-block block-d"><b>42</b><small>INDEX 07</small></div>
+              </div>
+              <div class="stage-caption stage-caption-left"><span class="caption-dot"></span> SORTED INPUT</div>
+              <div class="stage-caption stage-caption-right">O(log n) <span>SEARCH</span></div>
+              <div class="stage-index">01 <span>/</span> 03</div>
+            </div>
+            <div class="visual-bottomline"><span>REPEATEDLY DIVIDE THE SEARCH RANGE</span><span class="visual-coordinates">28° 14'  /  01:∞</span></div>
+          </div>
+        </section>
+
+        <section class="feature-row section-pad" id="method">
+          <div class="feature-heading"><span class="section-kicker">THE FORMA METHOD</span><h2>Less telling.<br><span class="muted">More thinking.</span></h2></div>
+          <div class="feature-card feature-card-orange"><span class="card-number">01 / NOTICE</span><div class="feature-symbol symbol-spark">✳</div><h3>Find the gap</h3><p>We look at your reasoning, not just the final answer.</p><span class="card-arrow">↗</span></div>
+          <div class="feature-card feature-card-yellow"><span class="card-number">02 / GUIDE</span><div class="feature-symbol symbol-pulse">⌁</div><h3>Think it through</h3><p>Progressive hints move you forward without giving it away.</p><span class="card-arrow">↗</span></div>
+          <div class="feature-card feature-card-ice"><span class="card-number">03 / REFLECT</span><div class="feature-symbol symbol-target">◎</div><h3>Make it stick</h3><p>Finish with a clear understanding summary and next step.</p><span class="card-arrow">↗</span></div>
+        </section>
+
+        <section class="concept-section section-pad" id="concept">
+          <div class="section-heading-row">
+            <div><span class="section-kicker">YOUR FIRST CONCEPT / 01</span><h2>Binary Search<span class="heading-period">.</span></h2></div>
+            <p>Search smarter by cutting the possible range in half, again and again.</p>
+          </div>
+          <div class="concept-grid">
+            <article class="concept-feature">
+              <div class="concept-feature-top"><span class="tiny-tag">THE IDEA</span><span class="mono-label">01 — 03</span></div>
+              <div class="concept-art" aria-hidden="true">
+                <div class="concept-art-grid"></div>
+                <div class="divide-line"></div>
+                <div class="concept-node node-one">LOW</div><div class="concept-node node-two">MID</div><div class="concept-node node-three">HIGH</div>
+                <div class="concept-orbit"></div>
+                <div class="concept-art-note">HALVE THE SEARCH SPACE</div>
+              </div>
+              <h3>Keep the possible half.</h3>
+              <p>Instead of checking every item, use the middle value to decide which half can still contain your target.</p>
+              <a href="#visual-lab" class="arrow-link">Explore the visual lab <span>↗</span></a>
+            </article>
+            <div class="concept-facts">
+              <article class="fact-card"><span class="fact-index">A / PREREQUISITE</span><div class="fact-icon">↗</div><h3>Sorted ascending</h3><p>The input must be in ascending order so one half can be safely discarded after each comparison.</p></article>
+              <article class="fact-card"><span class="fact-index">B / TIME COMPLEXITY</span><div class="fact-value">O(log n)</div><h3>Logarithmic time</h3><p>Each iteration removes approximately half of the remaining search range.</p></article>
+              <article class="fact-card"><span class="fact-index">C / EXTRA SPACE</span><div class="fact-value">O(1)</div><h3>Constant space</h3><p>The iterative approach uses a fixed number of extra variables.</p></article>
+              <article class="fact-card fact-card-dark"><span class="fact-index">THE SEARCH RULE</span><div class="rule-lines"><span>VALUE &lt; TARGET <b>→</b> LOW = MID + 1</span><span>VALUE &gt; TARGET <b>→</b> HIGH = MID − 1</span></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="visual-lab section-pad" id="visual-lab">
+          <div class="section-heading-row lab-heading">
+            <div><span class="section-kicker">SEE THE LOGIC MOVE</span><h2>Search, in motion<span class="heading-period">.</span></h2></div>
+            <p>Play through the exact reference example. Watch the search window shrink with every comparison.</p>
+          </div>
+          <div class="lab-panel">
+            <div class="lab-panel-head"><div><span class="tiny-tag tiny-tag-light">LIVE TRACE / FIXED EXAMPLE</span><h3>Find <span class="target-number">31</span> in the array</h3></div><div class="lab-controls"><button class="button button-outline" id="reset-trace">↺ Reset</button><button class="button button-light button-play" id="play-trace">▶ <span>Play trace</span></button></div></div>
+            <div class="trace-array-wrap"><div class="trace-bracket"><span id="range-label">SEARCH RANGE · 0—8</span><span class="target-label">TARGET = 31</span></div><div class="trace-array" id="trace-array" aria-label="Binary search array"></div></div>
+            <div class="trace-footer"><div class="trace-step"><span class="trace-step-label">CURRENT ITERATION</span><strong id="trace-iteration">READY</strong></div><div class="trace-explain" id="trace-explain">Press play to see how each comparison narrows the possible range.</div><div class="trace-mid"><span>MIDDLE VALUE</span><strong id="trace-mid">—</strong></div></div>
+            <div class="trace-progress" aria-label="Trace progress"><span id="trace-progress-bar"></span></div>
+          </div>
+          <div class="lab-notes"><div><span class="note-num">01</span><p><b>Start wide.</b> Low = 0, High = 8.</p></div><div><span class="note-num">02</span><p><b>Compare the middle.</b> Keep the only possible half.</p></div><div><span class="note-num">03</span><p><b>Repeat.</b> Stop when the target is found or the range is invalid.</p></div></div>
+        </section>
+
+        <section class="practice-section section-pad" id="practice">
+          <div class="practice-heading"><div><span class="section-kicker">YOUR TURN / NO. 001</span><h2>Let’s work it out<span class="heading-period">.</span></h2><p>Explain your reasoning in your own words. Your tutor will guide you, not grade you on speed.</p></div><div class="practice-stamp"><span>MAX</span><b>03</b><small>LEARNER TURNS</small></div></div>
+          <div class="practice-layout">
+            <aside class="problem-card">
+              <div class="problem-card-head"><span class="tiny-tag">THE PRACTICE PROBLEM</span><span class="problem-status"><i></i> ALWAYS VISIBLE</span></div>
+              <h3>Locate the target.</h3>
+              <p>Consider this sorted array and find the position of <b>31</b> using Binary Search.</p>
+              <div class="problem-array" id="problem-array"></div>
+              <div class="problem-target"><span>TARGET ELEMENT</span><strong>31</strong></div>
+              <div class="problem-checklist"><span class="tiny-tag">YOUR EXPLANATION SHOULD INCLUDE</span><ol><li>Initial <code>low</code> and <code>high</code></li><li>Every <code>mid</code> and middle value</li><li>How the boundaries change</li><li>The final index</li><li>Middle elements inspected</li></ol></div>
+              <div class="problem-reminder"><span>✳</span><p><b>Remember</b> — indexes start at zero. The array is already sorted.</p></div>
+            </aside>
+
+            <div class="tutor-card">
+              <div class="tutor-head"><div class="tutor-avatar"><span>✳</span></div><div class="tutor-title"><b>Forma tutor</b><span><i></i> <span id="tutor-mode-label">Preview tutor</span></span></div><div class="turn-counter" id="turn-counter"><span>TURN</span><b>0</b><em>/ 3</em></div></div>
+              <div class="tutor-progress"><span id="turn-progress"></span></div>
+              <div class="tutor-feed" id="tutor-feed" aria-live="polite" aria-relevant="additions text">
+                <div class="chat-message tutor-message"><div class="message-avatar">✳</div><div class="message-content"><span class="message-author">FORMA TUTOR <time>JUST NOW</time></span><p>Welcome. Take a moment to study the array and target. How would you use Binary Search to locate <b>31</b>? Walk me through your thinking, including how the search range changes.</p></div></div>
+              </div>
+              <div class="turn-notice" id="turn-notice"><span class="notice-icon">◎</span><span>You have up to <b>3 turns</b> and <b>2 progressive hints</b>.</span></div>
+              <form id="answer-form" class="answer-form">
+                <label class="sr-only" for="answer-input">Your Binary Search explanation</label>
+                <textarea id="answer-input" rows="3" maxlength="6000" placeholder="Write your explanation here… (low, high, mid, comparisons, updates)"></textarea>
+                <div class="composer-bottom"><span id="char-count">0 / 6000</span><button type="submit" class="button button-light" id="submit-answer">Send answer <span>↗</span></button></div>
+              </form>
+              <div class="tutor-tools"><button type="button" class="tool-link" id="show-solution">Show solution <span>↗</span></button><span class="tool-separator">·</span><button type="button" class="tool-link" id="new-run" disabled>Start new run <span>↻</span></button><span class="tool-hint">Your progress is not saved.</span></div>
+              <div class="ai-notice" id="ai-notice"><span class="notice-pulse"></span><span>Preview mode is active. Add a Gemini API key to enable the AI tutor.</span><a href="#setup">Setup ↗</a></div>
+              <section class="summary-panel" id="summary-panel" hidden>
+                <div class="summary-top"><span class="tiny-tag">RUN COMPLETE / REFLECTION</span><span class="summary-spark">✳</span></div>
+                <span class="summary-level" id="summary-level">DEVELOPING</span>
+                <h3 id="summary-title">You’re building the reasoning.</h3>
+                <p id="summary-reason"></p>
+                <div class="summary-gap"><span>OBSERVED GAP</span><p id="summary-gap-text"></p></div>
+                <div class="summary-next"><span>NEXT STEP / ONE RECOMMENDATION</span><p id="summary-next-text"></p></div>
+                <button type="button" class="button button-light" id="summary-new-run">Start a fresh run <span>↻</span></button>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <section class="insights-section section-pad" id="insights">
+          <div class="section-heading-row"><div><span class="section-kicker">THE BIG PICTURE</span><h2>Why halves matter<span class="heading-period">.</span></h2></div><p>Watch the candidate range shrink across the three comparisons in this exact example.</p></div>
+          <div class="insights-grid">
+            <article class="graph-card"><div class="graph-card-head"><div><span class="tiny-tag">RANGE REDUCTION</span><h3>Watch the possible range shrink.</h3></div><span class="graph-legend"><i></i> Remaining candidates</span></div><div class="graph-area"><svg id="complexity-chart" viewBox="0 0 660 250" role="img" aria-label="Graph showing Binary Search candidate elements shrinking from nine to four to one across iterations"><defs><linearGradient id="binary-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9ff5f" stop-opacity=".28"/><stop offset="1" stop-color="#d9ff5f" stop-opacity="0"/></linearGradient></defs><g class="chart-grid"><path d="M46 24H638M46 76H638M46 128H638M46 180H638M46 220H638"/><path d="M46 24V220M243 24V220M440 24V220M638 24V220"/></g><g class="chart-labels"><text x="8" y="28">9</text><text x="8" y="80">6</text><text x="8" y="132">3</text><text x="8" y="184">1</text><text x="8" y="224">0</text><text x="40" y="242">START</text><text x="229" y="242">ITER 1</text><text x="426" y="242">ITER 2</text><text x="622" y="242">ITER 3</text></g><path class="binary-area" d="M46 24 L243 111 L440 184 L638 220 L638 220 L46 220Z"/><path class="binary-line" d="M46 24 L243 111 L440 184 L638 220"/><circle class="chart-point" cx="46" cy="24" r="5"/><circle class="chart-point" cx="243" cy="111" r="5"/><circle class="chart-point" cx="440" cy="184" r="5"/><circle class="chart-point" cx="638" cy="220" r="5"/><text class="chart-callout" x="445" y="160">9 → 4 → 1</text></svg></div><div class="graph-caption"><span>CANDIDATE ELEMENTS / FIXED ARRAY</span><span>ITERATION →</span></div><p class="graph-footnote">In this supplied example, the possible range starts with 9 elements, shrinks to 4 after the first comparison, then to 1 before the target is found.</p></article>
+            <article class="metric-card"><span class="tiny-tag">AT A GLANCE / SUPPLIED TRACE</span><div class="metric-pair"><div><span>STARTING RANGE</span><strong>9</strong><small>candidate elements</small></div><div><span>INSPECTED</span><strong>3</strong><small>middle elements</small></div></div><div class="metric-divider"></div><div class="metric-highlight"><span>RANGE AFTER COMPARISONS</span><strong>9 → 4 → 1</strong><p>Each comparison removes the half that cannot contain the target.</p></div><div class="metric-bottom">TARGET FOUND AT ZERO-BASED INDEX 5.</div></article>
+          </div>
+        </section>
+
+        <section class="footer-cta section-pad" id="setup">
+          <div><span class="section-kicker">KEEP THE CURIOSITY GOING</span><h2>Understanding is<br><span class="serif-word">built,</span> not delivered.</h2></div>
+          <div class="footer-cta-side"><p>Start a new run, notice what changed in your reasoning, and keep moving one clear step at a time.</p><a class="button button-light" href="#practice">Back to practice <span>↗</span></a><span class="footer-small">TO ACTIVATE GEMINI AI · ADD GEMINI_API_KEY TO A PRIVATE .env FILE · RESTART THE SERVER</span></div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><a class="brand" href="#top" aria-label="Forma home"><span class="brand-mark"><i></i><i></i><i></i></span></a><span>© 2026 FORMA LEARNING COMPANION</span><span>TEACH, DON’T TELL. <b>✳</b></span><a href="#top">BACK TO TOP ↑</a></footer>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
